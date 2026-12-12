@@ -139,9 +139,11 @@
           })
           .catch(function () {
             showStatus(
-              "<strong>전송이 되지 않았습니다.</strong> 번거롭지만 아래 '메일로 보내기' 또는 '내용 복사'를 이용해 " +
+              "<strong>전송이 되지 않았습니다.</strong> 잠시 후 다시 시도하시거나, <em>내용 복사</em>로 복사해 <a href=\"mailto:" +
                 EMAIL +
-                " 로 보내 주세요."
+                "\">" +
+                EMAIL +
+                "</a> 로 보내 주세요."
             );
           });
         return;
