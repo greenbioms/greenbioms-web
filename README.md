@@ -48,23 +48,17 @@
 - `data-cat` 은 필터 칩과 맞춰야 합니다. 칩 목록은 각 페이지의 `.filters` 안에 있습니다.
 - 필터 칩의 숫자(`chip__count`)와 제목의 종수 표기도 함께 고쳐 주세요.
 
-## 문의 양식 — 지금은 메일(mailto) 방식
+## 문의 양식 — Web3Forms 로 웹에서 바로 접수
 
-- `메일로 보내기` → 작성 내용으로 `greenbioms@gmail.com` 행 메일 창을 엽니다.
-- `내용 복사` → 같은 내용을 클립보드로 복사합니다.
-- 서버가 없어도 동작하지만, 방문자의 메일 앱이 설정돼 있어야 실제 발송이 됩니다.
+`inquiry-services-page/index.html` 의 문의 양식은 **Web3Forms**(https://web3forms.com)에 연결되어 있어,
+방문자가 `문의 보내기` 를 누르면 웹에서 바로 접수되고 `greenbioms@gmail.com` 으로 메일이 도착합니다.
 
-### Web3Forms 로 바꾸려면 (권장: 실제 접수·기록)
-
-1. https://web3forms.com 에서 `greenbioms@gmail.com` 으로 access key 를 받습니다.
-2. `inquiry-services-page/index.html` 의 `<form ... data-inquiry-form data-endpoint="">` 에
-   주소를 넣습니다: `data-endpoint="https://api.web3forms.com/submit"`.
-3. 같은 form 안에 hidden 필드를 추가합니다.
-   ```html
-   <input type="hidden" name="access_key" value="발급받은키">
-   <input type="hidden" name="subject" value="[그린바이오소재과학] 홈페이지 문의">
-   ```
-- `assets/js/app.js` 는 `data-endpoint` 가 있으면 fetch 로 POST 하고, 실패하면 메일·복사 안내를 보여 줍니다.
+- `data-endpoint="https://api.web3forms.com/submit"` — `assets/js/app.js` 가 FormData 로 POST 합니다.
+- hidden 필드: `access_key`(폼 키) · `subject`(메일 제목) · `botcheck`(스팸 방지용 허니팟, 화면에 보이지 않음).
+- 접수 내역은 Web3Forms 대시보드(https://app.web3forms.com, `greenbioms@gmail.com` 로그인)에서도 볼 수 있습니다.
+  무료 플랜은 월 250건입니다.
+- `내용 복사` 는 전송이 되지 않을 때를 위한 예비 수단입니다(클립보드 복사 후 메일로 발송).
+- Access Key 교체: Web3Forms 에서 새 폼을 만들고 `access_key` 값만 바꾸면 됩니다(키는 공개 클라이언트 키).
 - Formspree 등 다른 서비스도 같은 방식(엔드포인트 + hidden 필드)으로 붙일 수 있습니다.
 
 ## 배포 (Cloudflare Pages)
