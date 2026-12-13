@@ -1,8 +1,47 @@
-/* 그린바이오소재과학 static site — small, dependency-free enhancements */
+/* GreenBio Materials Science — static site enhancements (KO/EN) */
 (function () {
   "use strict";
 
   var EMAIL = "greenbioms@gmail.com";
+  var EN = (document.documentElement.getAttribute("lang") || "").toLowerCase().indexOf("en") === 0;
+
+  var T = EN
+    ? {
+        mailIntro: "Hello, I would like to send a quote or technical inquiry to GreenBio Materials Science (GREENBIOMS).",
+        fName: "Name",
+        fCompany: "Company / institution",
+        fPhone: "Phone",
+        fEmail: "Email",
+        fService: "Service of interest",
+        fMessage: "Inquiry",
+        dash: "-",
+        subject: "[GREENBIOMS] Quote & technical inquiry - ",
+        mailFooter: "Sent from the GreenBio Materials Science website inquiry form.",
+        sent: "<strong>Your inquiry has been submitted.</strong> Our team will reply to the contact details you left.",
+        sendFail: "<strong>Your message could not be sent.</strong> Please try again in a moment, or use <em>Copy message</em> and send it to <a href=\"mailto:" + EMAIL + "\">" + EMAIL + "</a>.",
+        mailOpened: "<strong>Your email app has opened.</strong> Please check the message before sending. If nothing opens, use <a href=\"mailto:",
+        mailOpened2: "\">this link to write the email</a>, or use <em>Copy message</em> below and send it to <a href=\"mailto:" + EMAIL + "\">" + EMAIL + "</a>.",
+        copied: "<strong>Message copied.</strong> Please paste it into an email to " + EMAIL + ".",
+        copyFail: "Copying failed. Please select the text and copy it manually."
+      }
+    : {
+        mailIntro: "안녕하세요, 그린바이오소재과학에 견적·기술 문의드립니다.",
+        fName: "담당자",
+        fCompany: "회사/기관",
+        fPhone: "연락처",
+        fEmail: "이메일",
+        fService: "관심 서비스",
+        fMessage: "문의 내용",
+        dash: "-",
+        subject: "[그린바이오소재과학] 견적·기술 문의 - ",
+        mailFooter: "그린바이오소재과학 홈페이지 문의 양식에서 보냈습니다.",
+        sent: "<strong>문의가 접수되었습니다.</strong> 남겨 주신 연락처로 담당자가 회신드립니다.",
+        sendFail: "<strong>전송이 되지 않았습니다.</strong> 잠시 후 다시 시도하시거나, <em>내용 복사</em>로 복사해 <a href=\"mailto:" + EMAIL + "\">" + EMAIL + "</a> 로 보내 주세요.",
+        mailOpened: "<strong>메일 작성 창을 열었습니다.</strong> 보내기 전에 내용을 한 번 확인해 주세요. 메일 앱이 열리지 않으면 <a href=\"",
+        mailOpened2: "\">여기를 눌러 메일 쓰기</a>를 열거나, 아래 <em>내용 복사</em>로 복사해 <a href=\"mailto:" + EMAIL + "\">" + EMAIL + "</a> 로 보내 주세요.",
+        copied: "<strong>문의 내용을 복사했습니다.</strong> " + EMAIL + " 로 붙여넣어 보내 주세요.",
+        copyFail: "복사가 되지 않았습니다. 문의 내용을 직접 선택해 복사해 주세요."
+      };
 
   /* ---------- mobile navigation ---------- */
   function initNav() {
@@ -82,25 +121,25 @@
         return el && el.value ? el.value.trim() : "";
       };
       var lines = [
-        "안녕하세요, 그린바이오소재과학에 견적·기술 문의드립니다.",
+        T.mailIntro,
         "",
-        "· 담당자: " + get("name"),
-        "· 회사/기관: " + (get("company") || "-"),
-        "· 연락처: " + get("phone"),
-        "· 이메일: " + (get("email") || "-"),
-        "· 관심 서비스: " + get("service"),
+        "· " + T.fName + ": " + get("name"),
+        "· " + T.fCompany + ": " + (get("company") || T.dash),
+        "· " + T.fPhone + ": " + get("phone"),
+        "· " + T.fEmail + ": " + (get("email") || T.dash),
+        "· " + T.fService + ": " + get("service"),
         "",
-        "· 문의 내용",
+        "· " + T.fMessage,
         get("message"),
         "",
         "—",
-        "그린바이오소재과학 홈페이지 문의 양식에서 보냈습니다."
+        T.mailFooter
       ];
       return lines.join("\n");
     }
 
     function mailtoLink() {
-      var subject = "[그린바이오소재과학] 견적·기술 문의 - " + form.elements.name.value.trim();
+      var subject = T.subject + form.elements.name.value.trim();
       return (
         "mailto:" +
         EMAIL +
@@ -123,7 +162,7 @@
 
       var endpoint = form.getAttribute("data-endpoint") || "";
       if (endpoint) {
-        // Optional: Web3Forms / Formspree style endpoint (see README).
+        // Web3Forms / Formspree style endpoint (see README).
         var data = new FormData(form);
         fetch(endpoint, {
           method: "POST",
@@ -132,35 +171,18 @@
         })
           .then(function (res) {
             if (!res.ok) throw new Error("HTTP " + res.status);
-            showStatus(
-              "<strong>문의가 접수되었습니다.</strong> 남겨 주신 연락처로 담당자가 회신드립니다."
-            );
+            showStatus(T.sent);
             form.reset();
           })
           .catch(function () {
-            showStatus(
-              "<strong>전송이 되지 않았습니다.</strong> 잠시 후 다시 시도하시거나, <em>내용 복사</em>로 복사해 <a href=\"mailto:" +
-                EMAIL +
-                "\">" +
-                EMAIL +
-                "</a> 로 보내 주세요."
-            );
+            showStatus(T.sendFail);
           });
         return;
       }
 
       var link = mailtoLink();
       window.location.href = link;
-      showStatus(
-        "<strong>메일 작성 창을 열었습니다.</strong> 보내기 전에 내용을 한 번 확인해 주세요. " +
-          "메일 앱이 열리지 않으면 <a href=\"" +
-          link +
-          "\">여기를 눌러 메일 쓰기</a>를 열거나, 아래 <em>내용 복사</em>로 복사해 <a href=\"mailto:" +
-          EMAIL +
-          "\">" +
-          EMAIL +
-          "</a> 로 보내 주세요."
-      );
+      showStatus(T.mailOpened + link + T.mailOpened2);
     });
 
     if (copyBtn) {
@@ -168,7 +190,7 @@
         if (!form.reportValidity()) return;
         var text = "To: " + EMAIL + "\n\n" + buildMailBody();
         var done = function () {
-          showStatus("<strong>문의 내용을 복사했습니다.</strong> " + EMAIL + " 로 붙여넣어 보내 주세요.");
+          showStatus(T.copied);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, fallback);
@@ -187,7 +209,7 @@
             document.execCommand("copy");
             done();
           } catch (err) {
-            showStatus("복사가 되지 않았습니다. 문의 내용을 직접 선택해 복사해 주세요.");
+            showStatus(T.copyFail);
           }
           document.body.removeChild(ta);
         }
@@ -204,17 +226,16 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () {
-      initNav();
-      initFilters();
-      initForm();
-      initYear();
-    });
-  } else {
+  function boot() {
     initNav();
     initFilters();
     initForm();
     initYear();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
   }
 })();
