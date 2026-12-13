@@ -71,6 +71,25 @@
     });
   }
 
+  /* ---------- language preference (gbms_lang cookie) ---------- */
+  /* 해외 IP 자동 영문 연결(functions/_middleware.js)이 이 쿠키를 존중한다.
+     직접 고른 언어를 30일 동안 기억한다. */
+  function initLangSwitch() {
+    var items = document.querySelectorAll(".lang-switch a[hreflang]");
+    if (!items.length) return;
+
+    Array.prototype.forEach.call(items, function (item) {
+      item.addEventListener("click", function (e) {
+        var lang = (item.getAttribute("hreflang") || "").toLowerCase();
+        if (lang !== "ko" && lang !== "en") return;
+        document.cookie =
+          "gbms_lang=" + lang + "; path=/; max-age=2592000; SameSite=Lax";
+        // 이미 그 언어 페이지에 있으면 다시 불러오지 않는다.
+        if (item.getAttribute("aria-current") === "page") e.preventDefault();
+      });
+    });
+  }
+
   /* ---------- catalog filters ---------- */
   function initFilters() {
     var groups = document.querySelectorAll("[data-filter-group]");
@@ -228,6 +247,7 @@
 
   function boot() {
     initNav();
+    initLangSwitch();
     initFilters();
     initForm();
     initYear();
