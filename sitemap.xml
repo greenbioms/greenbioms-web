@@ -1,23 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.greenbioms.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.greenbioms.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.greenbioms.com/handled-items/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/handled-items/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/handled-items/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/handled-items/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.greenbioms.com/en/handled-items/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/handled-items/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/handled-items/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/handled-items/"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.greenbioms.com/lab-equipment/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/lab-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/lab-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/lab-equipment/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.greenbioms.com/en/lab-equipment/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/lab-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/lab-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/lab-equipment/"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.greenbioms.com/inquiry-services-page/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/inquiry-services-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/inquiry-services-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/inquiry-services-page/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.greenbioms.com/en/inquiry-services-page/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/inquiry-services-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/inquiry-services-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/inquiry-services-page/"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
   </url>
 </urlset>
