@@ -13,6 +13,11 @@
         fPhone: "Phone",
         fEmail: "Email",
         fService: "Service of interest",
+        fPurpose: "Purpose / stage",
+        fQty: "Estimated quantity",
+        fTimeline: "Required timeline",
+        fDocs: "Documents needed",
+        fItems: "Items of interest / request list",
         fMessage: "Inquiry",
         dash: "-",
         subject: "[GREENBIOMS] Quote & technical inquiry - ",
@@ -31,6 +36,11 @@
         fPhone: "연락처",
         fEmail: "이메일",
         fService: "관심 서비스",
+        fPurpose: "용도/단계",
+        fQty: "희망 수량",
+        fTimeline: "희망 납기",
+        fDocs: "필요 서류",
+        fItems: "관심 품목 / 요청 목록",
         fMessage: "문의 내용",
         dash: "-",
         subject: "[그린바이오소재과학] 견적·기술 문의 - ",
@@ -90,41 +100,68 @@
     });
   }
 
-  /* ---------- catalog filters ---------- */
+  /* ---------- catalog filters + keyword search ---------- */
   function initFilters() {
-    var groups = document.querySelectorAll("[data-filter-group]");
-    Array.prototype.forEach.call(groups, function (bar) {
-      var target = document.querySelector(bar.getAttribute("data-filter-target"));
-      if (!target) return;
-      var cards = Array.prototype.slice.call(target.querySelectorAll("[data-cat]"));
-      var chips = Array.prototype.slice.call(bar.querySelectorAll("[data-filter]"));
+    var bar = document.querySelector("[data-filter-group]");
+    if (!bar) return;
+    var target = document.querySelector(bar.getAttribute("data-filter-target"));
+    if (!target) return;
+    var cards = Array.prototype.slice.call(target.querySelectorAll("[data-cat]"));
+    var chips = Array.prototype.slice.call(bar.querySelectorAll("[data-filter]"));
+    var search = document.querySelector("[data-catalog-search]");
+    var clearBtn = document.querySelector("[data-search-clear]");
+    var countEl = document.querySelector("[data-filter-count]");
+    var note = document.querySelector("#catalog-empty");
+    var active = "all";
 
-      function apply(value) {
-        var visible = 0;
-        cards.forEach(function (card) {
-          var match =
-            value === "all" ||
-            card.getAttribute("data-group") === value ||
-            card.getAttribute("data-cat") === value;
-          card.hidden = !match;
-          if (match) visible++;
-        });
-        chips.forEach(function (chip) {
-          chip.setAttribute(
-            "aria-pressed",
-            chip.getAttribute("data-filter") === value ? "true" : "false"
-          );
-        });
-        var note = document.querySelector(target.getAttribute("data-empty-note") || "");
-        if (note) note.hidden = visible !== 0;
-      }
-
-      bar.addEventListener("click", function (e) {
-        var chip = e.target.closest("[data-filter]");
-        if (!chip) return;
-        apply(chip.getAttribute("data-filter"));
+    function apply() {
+      var q = search ? search.value.trim().toLowerCase() : "";
+      var visible = 0;
+      cards.forEach(function (card) {
+        var byCat =
+          active === "all" ||
+          card.getAttribute("data-group") === active ||
+          card.getAttribute("data-cat") === active;
+        var byText = !q || (card.textContent || "").toLowerCase().indexOf(q) !== -1;
+        var match = byCat && byText;
+        card.hidden = !match;
+        if (match) visible++;
       });
+      chips.forEach(function (chip) {
+        chip.setAttribute(
+          "aria-pressed",
+          chip.getAttribute("data-filter") === active ? "true" : "false"
+        );
+      });
+      if (countEl) {
+        var tpl = countEl.getAttribute(EN ? "data-tpl-en" : "data-tpl-ko") || "{n}";
+        countEl.textContent = tpl.replace("{n}", visible).replace("{t}", cards.length);
+      }
+      if (note) note.hidden = visible !== 0;
+    }
+
+    bar.addEventListener("click", function (e) {
+      var chip = e.target.closest("[data-filter]");
+      if (!chip) return;
+      active = chip.getAttribute("data-filter");
+      apply();
     });
+
+    if (search) {
+      search.addEventListener("input", apply);
+      search.addEventListener("search", apply);
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        if (search) {
+          search.value = "";
+          search.focus();
+        }
+        apply();
+      });
+    }
+
+    apply();
   }
 
   /* ---------- inquiry form ---------- */
@@ -139,6 +176,15 @@
         var el = form.elements[name];
         return el && el.value ? el.value.trim() : "";
       };
+      var getChecked = function (name) {
+        var els = form.querySelectorAll('[name="' + name + '"]');
+        var out = [];
+        Array.prototype.forEach.call(els, function (el) {
+          if (el.checked) out.push(el.value);
+        });
+        return out.join(", ");
+      };
+      var items = get("items");
       var lines = [
         T.mailIntro,
         "",
@@ -147,13 +193,15 @@
         "· " + T.fPhone + ": " + get("phone"),
         "· " + T.fEmail + ": " + (get("email") || T.dash),
         "· " + T.fService + ": " + get("service"),
-        "",
-        "· " + T.fMessage,
-        get("message"),
-        "",
-        "—",
-        T.mailFooter
+        "· " + T.fPurpose + ": " + (getChecked("purpose") || T.dash),
+        "· " + T.fQty + ": " + (get("quantity") || T.dash),
+        "· " + T.fTimeline + ": " + (get("timeline") || T.dash),
+        "· " + T.fDocs + ": " + (getChecked("docs") || T.dash)
       ];
+      if (items) {
+        lines.push("", "· " + T.fItems, items);
+      }
+      lines.push("", "· " + T.fMessage, get("message"), "", "—", T.mailFooter);
       return lines.join("\n");
     }
 
