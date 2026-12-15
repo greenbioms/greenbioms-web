@@ -1682,3 +1682,599 @@ button {
   flex-wrap: wrap;
   gap: 10px;
 }
+
+/* ==========================================================================
+   DRAFT (2026-12-15) — 멀티벤더 고객 맞춤 소싱형 시안용 추가 스타일
+   · 품목 카드 facts/actions
+   · 검색 + 결과 수
+   · 견적 담기 하단 바
+   · 문의 폼 담은 품목 · 조건 선택
+   · FAQ 아코디언
+   ========================================================================== */
+
+/* ---------- Catalog note (소싱 모델 안내) ---------- */
+
+.catalog-note {
+  margin-bottom: 22px;
+  padding: 20px 24px;
+  border: 1px solid var(--green-100);
+  border-radius: var(--radius);
+  background: var(--green-050);
+}
+
+.catalog-note ul {
+  display: grid;
+  gap: 8px;
+}
+
+.catalog-note li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #2c463a;
+}
+
+.catalog-note li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green-500);
+}
+
+.catalog-note strong {
+  color: var(--green-900);
+}
+
+/* ---------- Search + result count ---------- */
+
+.catalog-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-bottom: 18px;
+}
+
+.catalog-search {
+  position: relative;
+  flex: 1 1 320px;
+  max-width: 520px;
+}
+
+.catalog-search input {
+  width: 100%;
+  padding: 13px 42px 13px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.catalog-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.catalog-search input:focus {
+  outline: none;
+  border-color: var(--green-500);
+  box-shadow: 0 0 0 3px rgba(30, 122, 70, 0.12);
+}
+
+.catalog-search__clear {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.catalog-search__clear:hover {
+  background: var(--green-050);
+  color: var(--green-700);
+}
+
+.catalog-count {
+  font-size: 13px;
+  color: var(--muted-2);
+  margin-left: auto;
+}
+
+/* ---------- Item card: facts + actions ---------- */
+
+/* 카드 높이를 고르게: 설명은 3줄까지만 보이고 전체 문장은 HTML에 그대로 남긴다 */
+.item__desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 5.1em;
+}
+
+.item__facts {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  display: grid;
+  gap: 8px;
+}
+
+.item__fact {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.item__fact dt {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.7;
+  color: var(--green-600);
+}
+
+.item__fact dd {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.item__actions {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.item__actions .btn {
+  flex: 1 1 auto;
+}
+
+.btn--sm {
+  padding: 10px 16px;
+  font-size: 13.5px;
+}
+
+.btn--ghost.is-added {
+  background: var(--green-100);
+  border-color: var(--green-600);
+  color: var(--green-900);
+}
+
+/* ---------- Sourcing list bar (하단 고정) ---------- */
+
+.pickbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90;
+  padding: 12px 0;
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -10px 30px rgba(11, 27, 20, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.pickbar[hidden] {
+  display: none;
+}
+
+body.has-pickbar {
+  padding-bottom: 104px;
+}
+
+.pickbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.pickbar__count {
+  flex: none;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.pickbar__count strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--green-700);
+}
+
+.pickbar__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.pickbar__chip {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--green-050);
+  border: 1px solid var(--green-100);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--green-700);
+  white-space: nowrap;
+}
+
+.pickbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.pickbar__clear {
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--muted-2);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.pickbar__clear:hover {
+  color: var(--green-700);
+}
+
+/* ---------- Inquiry: 담은 품목 ---------- */
+
+.sourcing-pick {
+  margin-top: 24px;
+  padding: 20px 22px 22px;
+  border: 1px solid var(--green-100);
+  border-radius: var(--radius);
+  background: var(--green-050);
+}
+
+.sourcing-pick[hidden] {
+  display: none;
+}
+
+.sourcing-pick__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.sourcing-pick__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sourcing-pick__title strong {
+  color: var(--green-700);
+  font-size: 17px;
+}
+
+.sourcing-pick__chips {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sourcing-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--green-100);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--green-700);
+}
+
+.sourcing-chip button {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.sourcing-chip button:hover {
+  background: var(--green-700);
+  color: #fff;
+}
+
+.sourcing-pick .field {
+  margin-top: 16px;
+}
+
+.sourcing-pick .field textarea {
+  background: #fff;
+}
+
+/* ---------- Inquiry: 조건 선택 ---------- */
+
+.choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13.5px;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.choice:hover {
+  border-color: rgba(20, 83, 45, 0.35);
+}
+
+.choice input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--green-500);
+  cursor: pointer;
+}
+
+.choice:has(input:checked) {
+  border-color: var(--green-600);
+  background: var(--green-050);
+  color: var(--green-900);
+}
+
+.choice input:checked + span {
+  font-weight: 700;
+}
+
+.field__optional {
+  margin-left: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted-2);
+}
+
+/* ---------- FAQ ---------- */
+
+#faq {
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.faq {
+  margin-top: 34px;
+  max-width: 900px;
+  display: grid;
+  gap: 10px;
+}
+
+.faq__item {
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.faq__item[open] {
+  border-color: var(--green-100);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq__item summary {
+  position: relative;
+  padding: 17px 34px 17px 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary::after {
+  content: "+";
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--green-600);
+}
+
+.faq__item[open] summary::after {
+  content: "−";
+}
+
+.faq__body {
+  padding: 0 0 20px;
+  font-size: 14.2px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.faq__body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.faq__body li + li {
+  margin-top: 4px;
+}
+
+.faq__body p + p,
+.faq__body p + ul,
+.faq__body ul + p {
+  margin-top: 10px;
+}
+
+.faq__body strong {
+  color: var(--green-900);
+}
+
+.faq__more {
+  margin-top: 24px;
+  max-width: 900px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted-2);
+}
+
+.faq__more a {
+  color: var(--green-700);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---------- Catalog foot: 2 actions ---------- */
+
+.catalog-foot__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 860px) {
+  .item__fact {
+    grid-template-columns: 82px minmax(0, 1fr);
+  }
+
+  .catalog-note {
+    padding: 18px 18px;
+  }
+
+  .catalog-count {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 639px) {
+  .pickbar {
+    padding: 10px 0 12px;
+  }
+
+  body.has-pickbar {
+    padding-bottom: 148px;
+  }
+
+  .pickbar__inner {
+    gap: 8px 10px;
+  }
+
+  .pickbar__count {
+    order: 1;
+    flex: 1 1 auto;
+    font-size: 13px;
+  }
+
+  /* clear·CTA를 부모 플렉스로 올려 한 줄씩 정리한다 */
+  .pickbar__actions {
+    display: contents;
+  }
+
+  .pickbar__clear {
+    order: 2;
+    margin-left: auto;
+    align-self: center;
+  }
+
+  .pickbar__actions .btn {
+    order: 3;
+    flex: 1 1 100%;
+    padding: 12px 16px;
+  }
+
+  .pickbar__chips {
+    order: 4;
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .pickbar__chip {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .catalog-search {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .catalog-note li {
+    font-size: 13px;
+  }
+
+  .item__actions .btn {
+    flex: 1 1 auto;
+    padding: 10px 12px;
+  }
+
+  .choice {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+  }
+
+  .sourcing-pick {
+    padding: 18px 16px;
+  }
+
+  .faq__item {
+    padding: 0 16px;
+  }
+
+  .faq__item summary {
+    font-size: 14.5px;
+  }
+}
