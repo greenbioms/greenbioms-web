@@ -30,7 +30,7 @@
 <meta name="twitter:image" content="https://www.greenbioms.com/assets/img/og-image.png">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261215-1">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215-draft1">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -411,6 +411,21 @@
 
   <section class="page-body">
     <div class="container">
+      <div class="catalog-note">
+        <ul>
+          <li>We operate as a <strong>multi-vendor custom sourcing</strong> partner, matching your exact specifications, quantity and lead time across domestic and overseas suppliers and proposing the best available terms and alternatives.</li>
+          <li>Fixed prices and fixed MOQs are not listed. Tell us the specification and quantity and we confirm what can be supplied, and at what price.</li>
+          <li>We support inquiries from R&amp;D small-lot tests to pilot volumes; where small-quantity supply is restricted by supplier policy, stock availability, or packaging units, we advise the applicable MOQ or propose an equivalent alternative.</li>
+          <li>Add several items and send one inquiry — COA, MSDS and comparison quotations are prepared together with it.</li>
+        </ul>
+      </div>
+      <div class="catalog-tools">
+        <div class="catalog-search">
+          <input type="search" id="catalog-search" data-catalog-search placeholder="Search by item, use or specification (e.g. separator, -80 °C, autoclave)" aria-label="Search items" autocomplete="off">
+          <button class="catalog-search__clear" type="button" data-search-clear aria-label="Clear search">&times;</button>
+        </div>
+        <p class="catalog-count" data-filter-count data-tpl-ko="{n}종 표시 / 전체 {t}종" data-tpl-en="Showing {n} of {t}"></p>
+      </div>
       <div class="filters" role="group" aria-label="Category filters" data-filter-group data-filter-target="#catalog-items">
         <button class="chip" type="button" data-filter="all" aria-pressed="true">All<span class="chip__count">43</span></button>
         <button class="chip" type="button" data-filter="material" aria-pressed="false">Battery materials<span class="chip__count">14</span></button>
@@ -421,486 +436,830 @@
         <button class="chip" type="button" data-filter="Optical, Cell &amp; Bio QC" aria-pressed="false">Optical, Cell &amp; Bio QC<span class="chip__count">5</span></button>
         <button class="chip" type="button" data-filter="Water &amp; Environmental Measurement" aria-pressed="false">Water &amp; Environmental Measurement<span class="chip__count">6</span></button>
       </div>
-      <div class="items" id="catalog-items">
-<article class="item " data-group="material" data-cat="Battery Materials">
+      <div class="items" id="catalog-items" data-empty-note="#catalog-empty">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="cathode-material">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Cathode Active Material</h3>
-    <p class="item__spec">Powder &middot; NCM &middot; LFP &middot; LMFP &middot; single-crystal high-nickel</p>
     <p class="item__desc">The cathode active material at the heart of a lithium-ion cell. NCM, LFP, high-voltage single-crystal high-nickel and LMFP grades determine the energy density and power output of the cell.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Cathode active material for Li-ion cells — EV, ESS and small cells; high-energy and high-voltage R&D</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Powder · NCM (5/6/8 series) · LFP · LMFP · single-crystal high-nickel · D50 3–15 µm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Small lots from hundreds of g confirmed per supplier · equivalent or higher grade offered if discontinued</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="cathode-material" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=cathode-material">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/cathode-material.webp" alt="Cathode Active Material - Powder · NCM · LFP · LMFP · single-crystal high-nickel" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="anode-material">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Anode Active Material</h3>
-    <p class="item__spec">Powder &middot; artificial graphite &middot; silicon (SiOx&middot;Si-C) &middot; hard carbon</p>
     <p class="item__desc">Anode active materials that store and release lithium ions: artificial graphite, silicon composites (SiOx, Si-C) for fast charging and high energy density, and hard carbon for sodium-ion cells.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Anode active material — graphite and silicon-based high-capacity cells, Na-ion R&D</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Powder · artificial and natural graphite · SiOx / Si-C composite · hard carbon · D50 5–20 µm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted by pack size (e.g. 7.5 kg/bag); small splits confirmed per supplier · alternative grades compared</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="anode-material" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=anode-material">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/anode-material.webp" alt="Anode Active Material - Powder · artificial graphite · silicon (SiOx·Si-C) · hard carbon" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="binder">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Binder</h3>
-    <p class="item__spec">Polymer resin &middot; PVDF &middot; water-based (CMC&middot;SBR) &middot; dry-process PTFE</p>
     <p class="item__desc">Adhesive materials that hold the active material and conductive additive to the current collector and keep the electrode structure intact. Solvent-based PVDF, water-based systems (CMC, SBR, PAA) for silicon and eco-friendly processes, and PTFE for dry electrodes.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Electrode binder holding active material and conductive additive to the foil — solvent and water-based processes</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>PVDF powder or NMP solution · CMC, SBR, PAA water-based · PTFE dry-process binder</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after viscosity and solid-content review · sample and pilot quantities guided step by step</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="binder" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=binder">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/binder.webp" alt="Binder - Polymer resin · PVDF · water-based (CMC·SBR) · dry-process PTFE" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="lead-tab">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Lead Tab</h3>
-    <p class="item__spec">Aluminum &middot; nickel-plated</p>
     <p class="item__desc">Terminal components that draw current from the electrode to the external circuit, available in aluminum and nickel-plated specifications. Width, thickness and plating are quoted to suit your cell design.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Current lead from electrode to external circuit — pouch and prismatic cell assembly</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Aluminium · nickel · nickel-plated · width 2–10 mm · thickness 0.05–0.2 mm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted per cell design, width and plating · small quantities for coin-cell testing</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="lead-tab" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=lead-tab">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/lead-tab.webp" alt="Lead Tab - Aluminum · nickel-plated" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="separator">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Separator</h3>
-    <p class="item__spec">Porous film &middot; PE/PP &middot; ceramic (Al&#8322;O&#8323;) coating</p>
     <p class="item__desc">A film that physically separates cathode and anode to prevent short circuits while providing a pathway for lithium-ion transport. Ceramic-coated separators with improved heat resistance are also available.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Separates anode and cathode while conducting ions — cell safety and cycle life</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>PE / PP microporous film · ceramic (Al₂O₃) coated · thickness 7–25 µm · width 100–300 mm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted by coating, width and roll length · narrow slit lots for research confirmed per supplier</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="separator" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=separator">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/separator.webp" alt="Separator - Porous film · PE/PP · ceramic (Al₂O₃) coating" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="cell-pouch">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Cell Pouch</h3>
-    <p class="item__spec">Aluminum laminate film</p>
     <p class="item__desc">Aluminum laminate film used as the casing of pouch cells, responsible for sealing and protection against external impact. Specifications are quoted to match cell size and forming depth.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Pouch cell casing — sealing, insulation and impact protection</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Aluminium laminate film · thickness 80–160 µm · formed depth and width to order</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Specification discussed per cell size and forming depth · tooling requirements confirmed before quoting</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="cell-pouch" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=cell-pouch">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/cell-pouch.webp" alt="Cell Pouch - Aluminum laminate film" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="electrolyte">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Electrolyte</h3>
-    <p class="item__spec">Organic solvent + lithium salt &middot; functional additives (FEC&middot;VC etc.)</p>
     <p class="item__desc">The ion-conducting medium that shapes a cell's power characteristics and low-temperature performance, with functional additive combinations for high-voltage operation and longer cycle life.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Lithium-ion conduction medium — determines power, low-temperature and cycle performance</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Organic solvent + lithium salt (LiPF₆ etc.) · functional additives (FEC, VC) · custom formulation</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Custom formulation discussed from 1 kg; made-to-order confirmed · COA and MSDS provided</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="electrolyte" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=electrolyte">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/electrolyte.webp" alt="Electrolyte - Organic solvent + lithium salt · functional additives (FEC·VC etc.)" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="current-collector">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Current Collector</h3>
-    <p class="item__spec">Aluminum &middot; copper foil &middot; carbon-coated (Al/Cu) foil</p>
     <p class="item__desc">Metal foils that collect current from the electrode active-material layer and deliver it outward. Carbon-coated foils that lower interfacial resistance are also supplied.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Metal foil collecting current from the active layer and passing it to the terminal</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Aluminium and copper foil · thickness 6–20 µm · carbon-coated (Al/Cu) foil</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted by width, roll length and coating · small cut sheets confirmed per supplier</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="current-collector" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=current-collector">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/current-collector.webp" alt="Current Collector - Aluminum · copper foil · carbon-coated (Al/Cu) foil" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="conductive-agent">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Conductive Additive</h3>
-    <p class="item__spec">Carbon black and other carbon-based materials</p>
     <p class="item__desc">Carbon-based additives that raise electrical conductivity inside the electrode and lower internal resistance. Grades such as carbon black and low-dosage addition conditions are quoted on request.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Improves electrical conductivity in the electrode and lowers internal resistance</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Carbon black grades · primary particle 30–100 nm · supplied in bags (e.g. 7.5 kg)</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Small lots quoted after grade and loading review · equivalent grades advised together</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="conductive-agent" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=conductive-agent">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/conductive-agent.webp" alt="Conductive Additive - Carbon black and other carbon-based materials" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="coin-cell-parts">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Coin Cell Parts</h3>
-    <p class="item__spec">CR2032 cases &middot; spacers &middot; wave springs &middot; gaskets</p>
     <p class="item__desc">A set of essential consumables for R&amp;D coin-cell assembly: top and bottom cases, spacers, wave springs and insulating gaskets.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Consumables for coin-cell (CR2032 etc.) assembly — half-cell and control tests</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>CR2016 / CR2032 cases · spacer · wave spring · gasket</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Supplied in sets or individually, including under 10 sets · itemised quote per part</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="coin-cell-parts" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=coin-cell-parts">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/coin-cell-parts.webp" alt="Coin Cell Parts - CR2032 cases · spacers · wave springs · gaskets" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="cnt-conductive">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">CNT Conductive Additive</h3>
-    <p class="item__spec">SWCNT &middot; MWCNT powder and NMP or water-based slurry</p>
     <p class="item__desc">Carbon nanotube conductive additives that raise electrode conductivity with only a small addition. Well suited to silicon-anode and high-voltage cathode R&amp;D.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Conductivity at very low loading — silicon anode and high-voltage cathode R&D</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>SWCNT / MWCNT powder · NMP or water-based slurry · solid content 1–5%</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Powder discussed from gram quantities · slurry supply confirmed per supplier</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="cnt-conductive" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=cnt-conductive">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/cnt-conductive.webp" alt="CNT Conductive Additive - SWCNT · MWCNT powder and NMP or water-based slurry" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="solid-electrolyte">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Solid Electrolyte</h3>
-    <p class="item__spec">Oxide (LLZO) &middot; sulfide (LPSCl) powder</p>
     <p class="item__desc">Key ion-conducting materials for all-solid-state battery R&amp;D. Supplied in sealed, repackaged small quantities for laboratory testing, or on order, with safety in handling taken into account.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Ion-conducting material for all-solid-state cells — oxide and sulfide research</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>LLZO (oxide) · LPSCl (sulfide) powder · D50 1–10 µm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Split and sealed packaging from hundreds of g (sulfides kept dry) · lead time advised separately</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="solid-electrolyte" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=solid-electrolyte">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/solid-electrolyte.webp" alt="Solid Electrolyte - Oxide (LLZO) · sulfide (LPSCl) powder" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="coated-electrode-sheet">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Coated Electrode Sheet</h3>
-    <p class="item__spec">Cathode and anode sheets, coated and calendered</p>
     <p class="item__desc">Standard-format coated electrode sheets that can go straight from coin-cell punching into cell assembly, saving time on control samples and reference cell fabrication.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Coated and calendered sheets — punched for coin cells, used for control and baseline tests</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Cathode and anode coated and calendered · loading and density specified · cut size to order</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Custom loading and binder system confirmed per supplier · small runs of tens of sheets first</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="coated-electrode-sheet" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=coated-electrode-sheet">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/coated-electrode-sheet.webp" alt="Coated Electrode Sheet - Cathode and anode sheets, coated and calendered" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="material" data-cat="Battery Materials">
+<article class="item" data-group="material" data-cat="Battery Materials" data-item-id="lithium-metal-foil">
   <div class="item__body">
     <p class="item__cat">Battery Materials</p>
     <h3 class="item__name">Lithium Metal Foil</h3>
-    <p class="item__spec">Thin foil &middot; lithium chips for coin cells</p>
     <p class="item__desc">High-purity lithium metal anodes for half-cell evaluation and lithium-metal and solid-state battery research. Supplied on order in consideration of moisture reactivity.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Reference electrode for half cells — lithium metal and all-solid-state research</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Foil thickness 0.02–0.5 mm · Li chips for coin cells · 99.9% purity</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Made to order and dry-packed for moisture sensitivity; grams to tens of grams confirmed</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="lithium-metal-foil" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=lithium-metal-foil">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/lithium-metal-foil.webp" alt="Lithium Metal Foil - Thin foil · lithium chips for coin cells" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation">
+<article class="item" data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation" data-item-id="e01-fridge">
   <div class="item__body">
     <p class="item__cat">Refrigeration &amp; Cryopreservation</p>
     <h3 class="item__name">Laboratory Refrigerator</h3>
-    <p class="item__spec">Laboratory use &middot; reagent refrigerator &middot; explosion-proof</p>
     <p class="item__desc">Laboratory refrigerators that keep reagents, media and specimens safely at a constant temperature. Standard and explosion-proof models are quoted to match temperature uniformity and flammable-reagent storage requirements.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Storage for reagents, media and samples at 2–8 °C</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>100–1,500 L · 2–8 °C · explosion-proof, glass-door and drawer types</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration set after space and reagent types are checked · options quoted separately</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e01-fridge" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e01-fridge">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e01-fridge.webp" alt="Laboratory Refrigerator - Laboratory use · reagent refrigerator · explosion-proof" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation">
+<article class="item" data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation" data-item-id="e02-freezer">
   <div class="item__body">
     <p class="item__cat">Refrigeration &amp; Cryopreservation</p>
     <h3 class="item__name">Freezer</h3>
-    <p class="item__spec">Low (-20&#8451;) &middot; ultra-low (-80&#8451;) &middot; cryogenic (-150&#8451;)</p>
     <p class="item__desc">Freezers for long-term low-temperature storage of reagents, samples and cell lines. Low, ultra-low and cryogenic models are quoted according to storage temperature and capacity.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Low-temperature storage for reagents, samples and cell lines</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>-20 °C, -80 °C and -150 °C · 100–800 L</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after temperature, capacity and power supply review · import lead time advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e02-freezer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e02-freezer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e02-freezer.webp" alt="Freezer - Low (-20℃) · ultra-low (-80℃) · cryogenic (-150℃)" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation">
+<article class="item" data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation" data-item-id="e03-fridge-freezer">
   <div class="item__body">
     <p class="item__cat">Refrigeration &amp; Cryopreservation</p>
     <h3 class="item__name">Refrigerator-Freezer</h3>
-    <p class="item__spec">Combined refrigerated and frozen storage</p>
     <p class="item__desc">A combined unit with both refrigerated and frozen compartments, well suited to keeping reagents and samples together in a compact laboratory.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Combined refrigerated and frozen storage in one unit</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Fridge 2–8 °C plus freezer -10 to -30 °C · 200–600 L</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Installation in compact labs discussed · standalone combinations compared</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e03-fridge-freezer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e03-fridge-freezer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e03-fridge-freezer.webp" alt="Refrigerator-Freezer - Combined refrigerated and frozen storage" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation">
+<article class="item" data-group="equipment" data-cat="Refrigeration &amp; Cryopreservation" data-item-id="e04-ln2-tank">
   <div class="item__body">
     <p class="item__cat">Refrigeration &amp; Cryopreservation</p>
     <h3 class="item__name">LN2 Tank &middot; Controlled-Rate Freezer</h3>
-    <p class="item__spec">Vapor or liquid phase LN2 storage &middot; controlled-rate freezing</p>
     <p class="item__desc">LN2 tanks that cryopreserve cells and tissue in liquid nitrogen, and controlled-rate freezers that protect cell viability through gradual temperature reduction. Cell-therapy and biobank configurations are available on consultation.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Cryopreservation of cells and tissue with controlled-rate freezing — cell therapy and biobanking</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Vapour or liquid phase LN2 · 10–1,800 L · controlled-rate freezer</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration discussed after storage scale and filling review · installation and venting advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e04-ln2-tank" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e04-ln2-tank">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e04-ln2-tank.webp" alt="LN2 Tank · Controlled-Rate Freezer - Vapor or liquid phase LN2 storage · controlled-rate freezing" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e05-incubator">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Incubator</h3>
-    <p class="item__spec">BOD &middot; CO2 &middot; shaking incubators</p>
     <p class="item__desc">Incubators that culture microorganisms and cells under stable temperature and environmental conditions: BOD, CO2 and shaking incubators. Specifications are quoted to suit your culture purpose and capacity.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Microbial and cell culture at controlled temperature, CO₂ and shaking</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>BOD, CO₂ (5%), shaking · 50–800 L · jacketed and stainless types</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration set after purpose and capacity review · IQ/OQ document scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e05-incubator" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e05-incubator">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e05-incubator.webp" alt="Incubator - BOD · CO2 · shaking incubators" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e06-bioreactor">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Bioreactor &middot; Cell Concentration/Washing System</h3>
-    <p class="item__spec">Large-scale cell culture &middot; cell washer / concentrator</p>
     <p class="item__desc">Bioreactors for large-scale cell culture together with equipment that washes and concentrates harvested cells. We advise from small-scale R&amp;D processes through to GMP production.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Large-scale cell culture and washing or concentration of harvested cells</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>1–50 L single-use or stainless · centrifugal or hollow-fibre · cell washer</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Staged quotes from small R&D to GMP · consumable supply confirmed</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e06-bioreactor" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e06-bioreactor">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e06-bioreactor.webp" alt="Bioreactor · Cell Concentration/Washing System - Large-scale cell culture · cell washer / concentrator" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e07-clean-bench">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Clean Bench &middot; Biological Safety Cabinet</h3>
-    <p class="item__spec">Aseptic work bench &middot; BSC (Class II)</p>
     <p class="item__desc">Clean benches for aseptic work and Class II biological safety cabinets for handling pathogens. Configuration and size are quoted to suit your application and protection level.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Aseptic work bench and biological safety cabinet for handling pathogens</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Class II A2 / B2 · width 900–1,800 mm · vertical airflow · UV lamp</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Type set after use, class and space review · certification scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e07-clean-bench" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e07-clean-bench">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e07-clean-bench.webp" alt="Clean Bench · Biological Safety Cabinet - Aseptic work bench · BSC (Class II)" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e08-fume-hood">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Fume Hood</h3>
-    <p class="item__spec">Ducted &middot; ductless (filtered)</p>
     <p class="item__desc">Hoods that exhaust the gases produced when handling hazardous chemicals or powders. Ducted and filtered ductless types are supplied depending on whether ducting can be installed.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Exhaust of harmful vapours and powders during handling</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Ducted or ductless (filtered) · width 900–1,800 mm</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after duct route and exhaust review · filter replacement interval advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e08-fume-hood" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e08-fume-hood">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e08-fume-hood.webp" alt="Fume Hood - Ducted · ductless (filtered)" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e09-autoclave">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Autoclave</h3>
-    <p class="item__spec">Benchtop &middot; vertical &middot; large-capacity</p>
     <p class="item__desc">Equipment that sterilizes media, instruments and waste with high-temperature, high-pressure steam. Benchtop, vertical and large-capacity models are quoted according to installation space and throughput.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Steam sterilisation of media, glassware and waste</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Benchtop, vertical or large capacity 20–300 L · 121 °C · drying function</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Model selected after throughput, space and plumbing review · validation document scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e09-autoclave" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e09-autoclave">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e09-autoclave.webp" alt="Autoclave - Benchtop · vertical · large-capacity" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e10-pass-box">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Pass Box &middot; Weighing Booth</h3>
-    <p class="item__spec">Cleanroom pass box &middot; air shower &middot; weighing booth</p>
     <p class="item__desc">Pass boxes and air showers that reduce contamination of materials entering a cleanroom, and weighing booths that contain powder dispersal. Layouts are quoted to suit cleanliness class and process flow.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Reduces contamination at cleanroom transfer and contains powder dispersal</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Pass box, air shower, weighing booth · cleanliness class to suit</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration discussed after process flow and class review · interlock options advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e10-pass-box" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e10-pass-box">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e10-pass-box.webp" alt="Pass Box · Weighing Booth - Cleanroom pass box · air shower · weighing booth" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP">
+<article class="item" data-group="equipment" data-cat="Culture, Aseptic Work &amp; GMP" data-item-id="e11-tube-welder">
   <div class="item__body">
     <p class="item__cat">Culture, Aseptic Work &amp; GMP</p>
     <h3 class="item__name">Sterile Tube Welder &middot; Sealer</h3>
-    <p class="item__spec">Closed-system bag connection (welder) &middot; sealer</p>
     <p class="item__desc">Equipment that connects and seals closed-system culture bags and tubing aseptically. Planned together with closed processes such as cell-therapy manufacturing.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Sterile connection and sealing of closed-system bags and tubing</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Tube welder and sealer · matched to bag format and tubing material</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Closed-process setup discussed · consumables and tubing specifications confirmed together</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e11-tube-welder" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e11-tube-welder">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e11-tube-welder.webp" alt="Sterile Tube Welder · Sealer - Closed-system bag connection (welder) · sealer" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e12-centrifuge">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Centrifuge</h3>
-    <p class="item__spec">General &middot; refrigerated &middot; heated &middot; refrigerated/heated &middot; micro/benchtop</p>
     <p class="item__desc">The basic instrument for separating and pelleting samples by centrifugal force: general, refrigerated, heated and micro/benchtop models. Rotors and capacity are quoted to suit your protocol.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Separation and sedimentation of samples by centrifugation</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Standard, refrigerated or heating · 4,000–15,000 rpm · micro and benchtop</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after rotor, capacity and cooling review · rotor configuration advised separately</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e12-centrifuge" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e12-centrifuge">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e12-centrifuge.webp" alt="Centrifuge - General · refrigerated · heated · refrigerated/heated · micro/benchtop" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e13-sonicator">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Sonicator (Ultrasonic Equipment)</h3>
-    <p class="item__spec">Ultrasonic disruptor &middot; ultrasonic cleaner</p>
     <p class="item__desc">Equipment that disrupts cells or cleans instruments with ultrasound. Disruptors and cleaners are selected according to throughput and power.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Cell disruption, dispersion and cleaning of instruments</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Probe or bath type · 100–1,000 W · adjustable amplitude</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Model selected after throughput and power review · probe and consumables advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e13-sonicator" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e13-sonicator">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e13-sonicator.webp" alt="Sonicator (Ultrasonic Equipment) - Ultrasonic disruptor · ultrasonic cleaner" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e14-homogenizer">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Homogenizer</h3>
-    <p class="item__spec">Rotor-stator &middot; bead mill &middot; high-pressure</p>
     <p class="item__desc">Homogenizers that uniformly disperse and disrupt samples: rotor-stator, bead mill and high-pressure types, quoted to suit sample viscosity and throughput.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Homogeneous dispersion and milling, including high-viscosity slurries</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Rotor-stator, bead mill, high-pressure · 1–1,000 L/h</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Type selected after viscosity and throughput review · small batches discussed</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e14-homogenizer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e14-homogenizer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e14-homogenizer.webp" alt="Homogenizer - Rotor-stator · bead mill · high-pressure" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e15-stirrer">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Stirrer &middot; Shaker</h3>
-    <p class="item__spec">Hotplate stirrer &middot; overhead stirrer &middot; vortex &middot; orbital shaker</p>
     <p class="item__desc">Stirrers and shakers for mixing solutions and holding temperature. Hotplate stirrers, overhead stirrers, vortex mixers and orbital shakers are supplied by application.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Mixing, heating and suspending solutions</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Hotplate, overhead, vortex, orbital · up to 1,500 rpm and 300 °C</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted as a combination by use · options and spare parts availability confirmed</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e15-stirrer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e15-stirrer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e15-stirrer.webp" alt="Stirrer · Shaker - Hotplate stirrer · overhead stirrer · vortex · orbital shaker" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e16-evaporator">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Rotary Evaporator &middot; Freeze Dryer</h3>
-    <p class="item__spec">Rotary evaporator &middot; freeze dryer &middot; vacuum pump</p>
     <p class="item__desc">Rotary evaporators that concentrate solvents under reduced pressure and freeze dryers that lyophilize samples, quoted as complete configurations including vacuum pumps.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Vacuum concentration and freeze drying</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Rotary 1–50 L · freeze dryer 2–20 L · vacuum pump included</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration quoted after solvent and volume review · vacuum and cooling options advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e16-evaporator" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e16-evaporator">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e16-evaporator.webp" alt="Rotary Evaporator · Freeze Dryer - Rotary evaporator · freeze dryer · vacuum pump" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e17-dryer-furnace">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Drying Oven &middot; Furnace</h3>
-    <p class="item__spec">Hot-air dryer &middot; vacuum dryer &middot; ashing furnace</p>
     <p class="item__desc">Equipment for drying samples and glassware or firing at high temperature: hot-air and vacuum dryers and ashing furnaces, supplied for your temperature range and capacity.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Drying of samples and glassware, and high-temperature firing</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Hot air 40–300 °C, vacuum drying · furnace up to 1,700 °C · 20–500 L</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after temperature range, capacity and atmosphere review · power supply advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e17-dryer-furnace" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e17-dryer-furnace">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e17-dryer-furnace.webp" alt="Drying Oven · Furnace - Hot-air dryer · vacuum dryer · ashing furnace" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying">
+<article class="item" data-group="equipment" data-cat="Sample Prep, Separation, Heating &amp; Drying" data-item-id="e18-water-bath">
   <div class="item__body">
     <p class="item__cat">Sample Prep, Separation, Heating &amp; Drying</p>
     <h3 class="item__name">Water Bath &middot; Chiller</h3>
-    <p class="item__spec">Water bath &middot; circulating chiller &middot; dry bath</p>
     <p class="item__desc">Constant-temperature water baths for heating and holding samples, and circulating chillers for cooling equipment, quoted to suit temperature conditions and installation environment.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Constant-temperature heating and equipment cooling</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Water bath 5–100 °C · circulating chiller · dry bath</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Discussed after temperature range and circulation capacity review · site check included</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e18-water-bath" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e18-water-bath">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e18-water-bath.webp" alt="Water Bath · Chiller - Water bath · circulating chiller · dry bath" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Optical, Cell &amp; Bio QC">
+<article class="item" data-group="equipment" data-cat="Optical, Cell &amp; Bio QC" data-item-id="e19-microscope">
   <div class="item__body">
     <p class="item__cat">Optical, Cell &amp; Bio QC</p>
     <h3 class="item__name">Microscope</h3>
-    <p class="item__spec">Biological &middot; inverted (cell culture) &middot; fluorescence &middot; stereo</p>
     <p class="item__desc">Microscopes for observing cells, tissue and samples: biological, inverted, fluorescence and stereo models, quoted to suit observation purpose and magnification.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Observation of cells, tissue and samples</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Biological, inverted, fluorescence, stereo · 40–1,000x · camera option</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration discussed after purpose and magnification review · camera and software advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e19-microscope" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e19-microscope">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e19-microscope.webp" alt="Microscope - Biological · inverted (cell culture) · fluorescence · stereo" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Optical, Cell &amp; Bio QC">
+<article class="item" data-group="equipment" data-cat="Optical, Cell &amp; Bio QC" data-item-id="e20-flow-cytometer">
   <div class="item__body">
     <p class="item__cat">Optical, Cell &amp; Bio QC</p>
     <h3 class="item__name">Flow Cytometer</h3>
-    <p class="item__spec">Cell-surface markers &middot; purity &middot; viability analysis</p>
     <p class="item__desc">Instruments that quantitatively analyze cell-surface markers, purity and viability. Configured to suit applications such as cell-therapy QC.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Quantitative surface marker, purity and viability analysis — cell therapy QC</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>2–3 lasers · 6–12 fluorescence channels · autosampler</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration discussed after panel and QC purpose review · reagent and service scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e20-flow-cytometer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e20-flow-cytometer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e20-flow-cytometer.webp" alt="Flow Cytometer - Cell-surface markers · purity · viability analysis" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Optical, Cell &amp; Bio QC">
+<article class="item" data-group="equipment" data-cat="Optical, Cell &amp; Bio QC" data-item-id="e21-cell-counter">
   <div class="item__body">
     <p class="item__cat">Optical, Cell &amp; Bio QC</p>
     <h3 class="item__name">Cell Counter &middot; Colony Counter</h3>
-    <p class="item__spec">Automated cell counter &middot; colony counter</p>
     <p class="item__desc">Equipment that automatically counts cells and colonies, standardizing counting for culture and release testing and shortening the time it takes.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Automated counting of cells and colonies — standardising culture and release testing</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Automated or image-based · 6- to 96-well plates</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after counting method and throughput review · consumable supply advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e21-cell-counter" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e21-cell-counter">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e21-cell-counter.webp" alt="Cell Counter · Colony Counter - Automated cell counter · colony counter" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Optical, Cell &amp; Bio QC">
+<article class="item" data-group="equipment" data-cat="Optical, Cell &amp; Bio QC" data-item-id="e22-spectrophotometer">
   <div class="item__body">
     <p class="item__cat">Optical, Cell &amp; Bio QC</p>
     <h3 class="item__name">Spectrophotometer &middot; Plate Reader</h3>
-    <p class="item__spec">UV-Vis &middot; microplate reader &middot; PCR and more</p>
     <p class="item__desc">Spectrophotometers and microplate readers that measure absorbance and fluorescence, quoted to suit applications such as DNA and protein quantification and enzyme activity assays.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Absorbance and fluorescence — nucleic acid and protein quantification, enzyme activity</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>UV-Vis 190–1,100 nm · microplate reader · PCR</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Configuration discussed after wavelength and plate format review</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e22-spectrophotometer" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e22-spectrophotometer">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e22-spectrophotometer.webp" alt="Spectrophotometer · Plate Reader - UV-Vis · microplate reader · PCR and more" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Optical, Cell &amp; Bio QC">
+<article class="item" data-group="equipment" data-cat="Optical, Cell &amp; Bio QC" data-item-id="e23-rapid-microbio">
   <div class="item__body">
     <p class="item__cat">Optical, Cell &amp; Bio QC</p>
     <h3 class="item__name">Rapid Microbial &middot; Mycoplasma Detection System</h3>
-    <p class="item__spec">Rapid sterility and mycoplasma testing for short-schedule cell therapies</p>
     <p class="item__desc">Systems that test sterility and mycoplasma rapidly to fit the short release schedules of cell therapies. We advise on introducing them into QC release testing.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Rapid sterility and mycoplasma testing for short-shelf-life cell therapies</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Rapid sterility and mycoplasma · results in 24–72 h</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Adoption discussed against release schedule · validation and reagent scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e23-rapid-microbio" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e23-rapid-microbio">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e23-rapid-microbio.webp" alt="Rapid Microbial · Mycoplasma Detection System - Rapid sterility and mycoplasma testing for short-schedule cell therapies" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e24-water-purifier">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">Pure &middot; Ultrapure Water System</h3>
-    <p class="item__spec">Primary &middot; secondary &middot; tertiary (UPW)</p>
     <p class="item__desc">Pure and ultrapure water systems for laboratories and GMP facilities, from primary water to ultrapure water (UPW), supplied to your water-quality standard and consumption.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Water purification for laboratories and GMP facilities</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Type 1–3 (UPW) · 10–200 L/h · 18.2 MΩ resistivity</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>System quoted after water-quality and usage review · filter consumables advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e24-water-purifier" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e24-water-purifier">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e24-water-purifier.webp" alt="Pure · Ultrapure Water System - Primary · secondary · tertiary (UPW)" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e25-water-qc">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">Water Quality QC Analyzer</h3>
-    <p class="item__spec">TOC analyzer &middot; endotoxin tester</p>
     <p class="item__desc">TOC analyzers and endotoxin testers that manage the quality of purified and rinse water, with equipment and test methods aligned to GMP water-quality requirements.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Water quality control for purified and rinse water — TOC and endotoxin</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>TOC 0.001–50 ppm · endotoxin measurement · GMP water criteria</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Equipment and method discussed against GMP criteria · reagent supply scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e25-water-qc" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e25-water-qc">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e25-water-qc.webp" alt="Water Quality QC Analyzer - TOC analyzer · endotoxin tester" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e26-particle-counter">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">Cleanroom Monitoring Equipment</h3>
-    <p class="item__spec">Particle counter &middot; air sampler</p>
     <p class="item__desc">Equipment that measures airborne particles and viable microorganisms in cleanrooms, supplied for cleanliness-class control and routine monitoring.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Airborne particle and microbial measurement and routine cleanroom monitoring</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Particle counter 0.3–5 µm · air sampler 28.3 L/min</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after cleanliness class and monitoring cycle review · calibration interval advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e26-particle-counter" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e26-particle-counter">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e26-particle-counter.webp" alt="Cleanroom Monitoring Equipment - Particle counter · air sampler" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e27-stability-chamber">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">Stability Chamber &middot; Environmental Monitoring</h3>
-    <p class="item__spec">Constant temperature/humidity &middot; photostability chamber &middot; real-time EMS logger</p>
     <p class="item__desc">Constant-temperature/humidity and photostability chambers for pharmaceutical stability testing, plus monitoring that continuously records temperature, humidity and differential pressure in incubators, freezers and cleanrooms.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Pharmaceutical stability testing and continuous monitoring of incubators, freezers and cleanrooms</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>20–40 °C / 45–75% RH · photostability · EMS logger</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after test conditions and chamber volume review · IQ/OQ/PQ document scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e27-stability-chamber" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e27-stability-chamber">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e27-stability-chamber.webp" alt="Stability Chamber · Environmental Monitoring - Constant temperature/humidity · photostability chamber · real-time EMS logger" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e28-balance">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">Electronic &middot; Precision Balance</h3>
-    <p class="item__spec">Analytical (0.1 mg) &middot; precision &middot; moisture analyzer</p>
     <p class="item__desc">Weighing instruments from analytical (0.1 mg) and precision balances to moisture analyzers. We help you choose the right one for your samples and required accuracy.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>Sample weighing — analytical, precision and moisture measurement</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Analytical 0.1 mg · precision 0.001–0.1 g · moisture analyser</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Model selected after resolution and capacity review · calibration certificate scope advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e28-balance" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e28-balance">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e28-balance.webp" alt="Electronic · Precision Balance - Analytical (0.1 mg) · precision · moisture analyzer" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
-<article class="item " data-group="equipment" data-cat="Water &amp; Environmental Measurement">
+<article class="item" data-group="equipment" data-cat="Water &amp; Environmental Measurement" data-item-id="e29-ph-meter">
   <div class="item__body">
     <p class="item__cat">Water &amp; Environmental Measurement</p>
     <h3 class="item__name">pH &middot; Conductivity Meter</h3>
-    <p class="item__spec">Benchtop &middot; portable &middot; multi-parameter water quality meter</p>
     <p class="item__desc">Basic measurement instruments for the pH and conductivity of solutions: benchtop and portable meters and multi-parameter water-quality meters, supplied for your application.</p>
+    <dl class="item__facts">
+      <div class="item__fact"><dt>Main use</dt><dd>pH and conductivity measurement of solutions</dd></div>
+      <div class="item__fact"><dt>Typical specification</dt><dd>Benchtop or portable · pH 0–14 · conductivity 0.01 µS–2 S</dd></div>
+      <div class="item__fact"><dt>Sourcing note</dt><dd>Quoted after measurement items and environment review · electrode consumables advised</dd></div>
+    </dl>
+    <div class="item__actions">
+      <button class="btn btn--ghost btn--sm" type="button" data-add-item="e29-ph-meter" aria-pressed="false">Add to quote list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/?items=e29-ph-meter">Ask about this</a>
+    </div>
   </div>
   <div class="item__thumb">
     <img src="/assets/img/items/e29-ph-meter.webp" alt="pH · Conductivity Meter - Benchtop · portable · multi-parameter water quality meter" width="264" height="264" loading="lazy" decoding="async">
   </div>
 </article>
       </div>
-      <p class="empty-note" id="catalog-empty" hidden>No items in this category.</p>
+      <p class="empty-note" id="catalog-empty" hidden>No items match your search. Try another keyword, or send us a custom inquiry.</p>
 
       <div class="catalog-foot">
         <p>If the item you need is not on the list, or you still need to settle on a specification, tell us the application and quantity and we will confirm what we can supply.</p>
-        <a class="btn btn--primary" href="/en/inquiry-services-page/">Request a quote</a>
+        <div class="catalog-foot__actions"><a class="btn btn--primary" href="/en/inquiry-services-page/">Request a quote</a><a class="section__link" href="/en/inquiry-services-page/#faq">Read the FAQ <span aria-hidden="true">&rarr;</span></a></div>
       </div>
     </div>
   </section>
@@ -931,6 +1290,18 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/app.js?v=20261213-2" defer></script>
+<script src="/assets/js/app.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/catalog.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/sourcing.js?v=20261215-draft1" defer></script>
+<div class="pickbar" data-pickbar hidden aria-live="polite">
+  <div class="container pickbar__inner">
+    <p class="pickbar__count"><strong data-pickbar-count>0</strong> items selected</p>
+    <ul class="pickbar__chips" data-pickbar-chips></ul>
+    <div class="pickbar__actions">
+      <button class="pickbar__clear" type="button" data-pickbar-clear>Clear list</button>
+      <a class="btn btn--primary btn--sm" href="/en/inquiry-services-page/" data-pickbar-go>Get a quote for selected items</a>
+    </div>
+  </div>
+</div>
 </body>
 </html>
