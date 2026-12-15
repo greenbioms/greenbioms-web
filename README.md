@@ -11,6 +11,7 @@
 ├─ handled-items/index.html       취급 품목 전체 43종 (카테고리 필터)
 ├─ lab-equipment/index.html       실험실 장비 29종 (카테고리 필터)
 ├─ inquiry-services-page/index.html  견적·기술 문의 (3종 서비스 + 문의 양식)
+├─ privacy/index.html             개인정보처리방침 (국문) · en/privacy/index.html (영문)
 ├─ 404.html
 ├─ sitemap.xml · robots.txt
 ├─ _redirects · _headers          Cloudflare Pages 설정
@@ -57,9 +58,20 @@
 - hidden 필드: `access_key`(폼 키) · `subject`(메일 제목) · `botcheck`(스팸 방지용 허니팟, 화면에 보이지 않음).
 - 접수 내역은 Web3Forms 대시보드(https://app.web3forms.com, `greenbioms@gmail.com` 로그인)에서도 볼 수 있습니다.
   무료 플랜은 월 250건입니다.
+- 두 문의 양식(국문·영문)에는 **필수 개인정보 수집·이용 동의 체크박스**(`name="consent"`, `required`)가 있습니다.
+  체크하지 않으면 `form.reportValidity()` 검증에서 제출이 막히고, 체크 값은 접수 메일에도 함께 전달됩니다.
+  동의 문구의 `개인정보처리방침 보기` 링크는 `/privacy/`(영문은 `/en/privacy/`)로 연결됩니다.
 - `내용 복사` 는 전송이 되지 않을 때를 위한 예비 수단입니다(클립보드 복사 후 메일로 발송).
 - Access Key 교체: Web3Forms 에서 새 폼을 만들고 `access_key` 값만 바꾸면 됩니다(키는 공개 클라이언트 키).
 - Formspree 등 다른 서비스도 같은 방식(엔드포인트 + hidden 필드)으로 붙일 수 있습니다.
+
+## 개인정보처리방침
+
+`privacy/index.html`(국문) · `en/privacy/index.html`(영문) 이 `/privacy/` · `/en/privacy/` 로 게시됩니다.
+수집 항목·이용 목적·보유 기간·처리 위탁(Web3Forms · Cloudflare · GitHub)·정보주체의 권리·개인정보 보호책임자
+(대표 조명숙, `greenbioms@gmail.com`)를 담고 있으며, 시행일은 2026-12-15(버전 1.0)입니다.
+내용을 고칠 때는 두 파일의 같은 항목을 함께 고치고, 시행일과 버전, `sitemap.xml`의 `lastmod`도 갱신합니다.
+모든 페이지 푸터의 `개인정보처리방침`(영문 `Privacy Policy`) 링크가 이 페이지를 가리킵니다.
 
 ## 배포 (Cloudflare Pages)
 
