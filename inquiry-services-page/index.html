@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://www.greenbioms.com/assets/img/og-image.png">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261215-1">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215-draft1">
 <link rel="alternate" hreflang="ko" href="https://www.greenbioms.com/inquiry-services-page/">
 <link rel="alternate" hreflang="en" href="https://www.greenbioms.com/en/inquiry-services-page/">
 <link rel="alternate" hreflang="x-default" href="https://www.greenbioms.com/inquiry-services-page/">
@@ -171,6 +171,19 @@
           <h2 class="form-card__title">서비스 문의</h2>
           <p class="form-card__lead">아래 내용을 작성한 뒤 <strong>문의 보내기</strong>를 누르면 담당자 메일로 바로 접수됩니다.</p>
 
+        <div class="sourcing-pick" data-sourcing-pick hidden>
+          <div class="sourcing-pick__head">
+            <p class="sourcing-pick__title">담은 품목 <strong data-sourcing-count>0</strong>개</p>
+            <a class="section__link" href="/handled-items/">품목 더 담기 <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <ul class="sourcing-pick__chips" data-sourcing-chips></ul>
+          <div class="field">
+            <label for="f-items">관심 품목 / 요청 목록 <span class="field__optional">자동 입력 · 수정 가능</span></label>
+            <textarea id="f-items" name="items" rows="5" data-sourcing-textarea></textarea>
+            <p class="field__hint">담은 품목이 자동으로 들어갑니다. 규격·수량은 각 줄 뒤에 적어 주세요.</p>
+          </div>
+        </div>
+
           <div class="field-grid">
             <div class="field">
               <label for="f-name">담당자 이름<span class="req">*</span></label>
@@ -198,6 +211,32 @@
 <option value="복수 품목·기타">복수 품목·기타</option>
               </select>
             </div>
+            <div class="field field--full">
+              <label id="lbl-purpose">용도 / 단계 <span class="field__optional">선택</span></label>
+              <div class="choice-row" role="radiogroup" aria-labelledby="lbl-purpose">
+              <label class="choice"><input type="radio" name="purpose" value="R&D 소량 테스트"><span>R&D 소량 테스트</span></label>
+              <label class="choice"><input type="radio" name="purpose" value="파일럿·양산 검토"><span>파일럿·양산 검토</span></label>
+              <label class="choice"><input type="radio" name="purpose" value="장비 도입·교체"><span>장비 도입·교체</span></label>
+              </div>
+            </div>
+            <div class="field field--full">
+              <label id="lbl-docs">필요 서류 <span class="field__optional">복수 선택</span></label>
+              <div class="choice-row" role="group" aria-labelledby="lbl-docs">
+              <label class="choice"><input type="checkbox" name="docs" value="COA / 시험성적서"><span>COA / 시험성적서</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="MSDS"><span>MSDS</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="기관 비교견적서 필요"><span>기관 비교견적서 필요</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="세금계산서·검수서류 등 행정서류"><span>세금계산서·검수서류 등 행정서류</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-quantity">희망 수량 <span class="field__optional">선택</span></label>
+              <input id="f-quantity" name="quantity" type="text" placeholder="예) 양극재 500g, 코인셀 부품 10세트">
+            </div>
+            <div class="field">
+              <label for="f-timeline">희망 납기 <span class="field__optional">선택</span></label>
+              <input id="f-timeline" name="timeline" type="text" placeholder="예) 2주 이내 / 12월 말">
+            </div>
+
             <div class="field field--full">
               <label for="f-message">문의 내용<span class="req">*</span></label>
               <textarea id="f-message" name="message" required placeholder="예) LMFP 양극재 분말 500g, 코인셀 CR2032 부품 세트 10세트 견적과 납기를 알고 싶습니다."></textarea>
@@ -238,6 +277,48 @@
       </div>
     </div>
   </section>
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section__title">멀티벤더 고객 맞춤 소싱, 자주 묻는 질문</h2>
+      <p class="section__lead">소량 R&D부터 기관 구매 서류까지 — 실제 견적 응대에서 반복해서 나온 질문 8가지입니다.</p>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>소싱·공급 방식은 어떻게 되나요?</summary>
+          <div class="faq__body"><p>그린바이오소재과학은 단일 제조사에 국한되지 않는 <strong>멀티벤더 고객 맞춤 소싱</strong>으로 운영합니다. 문의하신 품목과 규격·수량·납기를 확인한 뒤 국내외 공급망을 비교 조회해 공급 가능 여부와 최적 조건을 안내드립니다.</p><p>그래서 홈페이지에는 품목별 재고나 고정 단가를 표시하지 않고, 문의하실 때마다 조건에 맞는 복수 공급사를 비교해 견적드립니다. 단종·수급 불안이 있을 때 동등 이상의 대안을 함께 찾아드리는 것도 이 방식의 장점입니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>R&amp;D 소량도 구매할 수 있나요? 최소 주문 수량은?</summary>
+          <div class="faq__body"><p>품목에 따라 다릅니다. 소재는 제조사 포장 단위(예: 7.5kg/bag)가 기준인 경우가 많지만, R&D 목적의 소량(1kg~5kg)은 매입처와 재고 상황에 따라 소분 공급이 가능합니다. 전해액처럼 조성 주문이 가능한 품목은 1kg부터 견적을 드린 뒤 발주 생산하는 경우가 있습니다.</p><p>다만 <strong>공급사의 정책, 재고 상황, 원포장 단위 등에 따라 소량 공급이 제한될 수 있습니다.</strong> 이 경우에는 적용되는 최소 주문 수량(MOQ)을 먼저 안내드리고, 꼭 소량이 필요하시면 동등 이상의 대체 규격이나 소분이 가능한 다른 공급사를 함께 찾아 제안해 드립니다.</p><p>원하시는 수량과 사용 목적(코인셀 평가·파우치셀·파일럿 등)을 알려주시면 공급 가능한 최소 단위와 그 단위 기준 단가를 함께 안내드립니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>견적을 요청할 때 무엇을 알려주면 되나요?</summary>
+          <div class="faq__body"><p>여섯 가지만 알려주시면 한 번에 정확한 견적을 드릴 수 있습니다.</p><ul><li>품명 (가능하면 등급·모델명)</li><li>규격 (입도·순도·두께·폭 등)</li><li>수량 (포장 단위 기준인지 낱개 기준인지)</li><li>희망 납기</li><li>사용 목적 (연구·평가·양산, 기관 구매 여부)</li><li>견적서 발행 명의와 필요 서류</li></ul><p>규격을 아직 정하지 못하셨다면 용도와 처리량만 알려주셔도 후보 사양을 비교해 안내드립니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>통상 납기는 얼마나 걸리나요?</summary>
+          <div class="faq__body"><ul><li>국내 재고품: 발주 후 2~3일 ~ 1주</li><li>국내 생산·조달품: 약 2~3주</li><li>SiC 등 특수 소재: 4~5주 (수량에 따라 다름)</li><li>수입품(PVDF 등): 4~8주 — 제조사 수출심사와 통관 기간 포함</li><li>장비: 모델에 따라 4~8주, 수입 장비는 통관 포함</li></ul><p>정확한 납기는 발주서 접수 후 매입처 확인을 거쳐 다시 안내드리며, 일정이 바뀌면 바로 알려드립니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>COA·MSDS·시험성적서를 받을 수 있나요?</summary>
+          <div class="faq__body"><p>네. 공급 품목의 COA(품질분석성적서)와 MSDS를 제공합니다. 원천 제조사에서 자료를 받아 전달하는 구조라 요청 후 1~3영업일이 걸릴 수 있고, 단종·모델 변경 건은 최신 등급의 자료로 대체됩니다.</p><p>기관 납품용 출하성적서가 필요하면 발주 시 미리 말씀해 주세요.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>기관 비교견적서와 세금계산서·검수서류도 지원하나요?</summary>
+          <div class="faq__body"><p>네. 기관·대기업 결재용 비교견적서 2부, 견적서와 발행 명의가 다른 세금계산서·거래명세서의 구분 발행, 물품사진·검사검수조서·계약서 날인까지 요청하신 서류를 세트로 준비합니다.</p><p>비고란 기재(과제명·담당자)와 날짜 지정 발행도 가능합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>쓰던 제품이 단종됐는데 대안이 있나요?</summary>
+          <div class="faq__body"><p>네. 단종·수급 불안 시 동등 이상 등급의 대체품을 찾아 기존 사양과 다른 부분(입도·함량·점도 등)을 명시해 안내드립니다.</p><p>재고가 남아 있는 곳도 함께 확인해 드리니, 평가 후 결정하실 수 있습니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>견적서 유효기간과 단가 변동은 어떻게 되나요?</summary>
+          <div class="faq__body"><p>견적 유효기간은 발행일로부터 30일이 기본이고, 기관 제출용은 요청 시 최대 3개월까지 발행합니다(비교견적 포함).</p><p>원자재·환율·매입처 정책에 따라 단가가 변동될 수 있어 실제 발주 시점에 단가를 다시 확인하며, 견적서에도 그 내용을 명시합니다. 확정 단가가 필요하시면 유효기간 안에 발주해 주세요.</p></div>
+        </details>
+      </div>
+      <p class="faq__more">더 궁금한 점은 <a href="mailto:greenbioms@gmail.com">greenbioms@gmail.com</a> 으로 문의해 주세요. 위 문의 양식에 품목·규격과 함께 적어 보내주셔도 담당자가 확인해 회신드립니다.</p>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -264,6 +345,8 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/app.js?v=20261213-2" defer></script>
+<script src="/assets/js/app.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/catalog.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/sourcing.js?v=20261215-draft1" defer></script>
 </body>
 </html>
