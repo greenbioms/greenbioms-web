@@ -30,7 +30,7 @@
 <meta name="twitter:image" content="https://www.greenbioms.com/assets/img/og-image.png">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261215-1">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215-draft1">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -174,6 +174,19 @@
           <h2 class="form-card__title">Service inquiry</h2>
           <p class="form-card__lead">Fill in the details below and press <strong>Send inquiry</strong> to submit directly to our team's mailbox.</p>
 
+        <div class="sourcing-pick" data-sourcing-pick hidden>
+          <div class="sourcing-pick__head">
+            <p class="sourcing-pick__title">Items in your list: <strong data-sourcing-count>0</strong></p>
+            <a class="section__link" href="/en/handled-items/">Add more items <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <ul class="sourcing-pick__chips" data-sourcing-chips></ul>
+          <div class="field">
+            <label for="f-items">Items of interest / request list <span class="field__optional">Filled in automatically · editable</span></label>
+            <textarea id="f-items" name="items" rows="5" data-sourcing-textarea></textarea>
+            <p class="field__hint">Your selected items are filled in here. Add specification and quantity after each line.</p>
+          </div>
+        </div>
+
           <div class="field-grid">
             <div class="field">
               <label for="f-name">Your name<span class="req">*</span></label>
@@ -201,6 +214,32 @@
 <option value="Multiple items &amp; other">Multiple items &amp; other</option>
               </select>
             </div>
+            <div class="field field--full">
+              <label id="lbl-purpose">Purpose / stage <span class="field__optional">Optional</span></label>
+              <div class="choice-row" role="radiogroup" aria-labelledby="lbl-purpose">
+              <label class="choice"><input type="radio" name="purpose" value="R&D small-scale test"><span>R&D small-scale test</span></label>
+              <label class="choice"><input type="radio" name="purpose" value="Pilot or mass-production review"><span>Pilot or mass-production review</span></label>
+              <label class="choice"><input type="radio" name="purpose" value="Equipment introduction / replacement"><span>Equipment introduction / replacement</span></label>
+              </div>
+            </div>
+            <div class="field field--full">
+              <label id="lbl-docs">Documents needed <span class="field__optional">Multiple choice</span></label>
+              <div class="choice-row" role="group" aria-labelledby="lbl-docs">
+              <label class="choice"><input type="checkbox" name="docs" value="COA / test report"><span>COA / test report</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="MSDS"><span>MSDS</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="Institutional comparison quotation"><span>Institutional comparison quotation</span></label>
+              <label class="choice"><input type="checkbox" name="docs" value="Tax invoice, inspection documents, etc."><span>Tax invoice, inspection documents, etc.</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-quantity">Estimated quantity <span class="field__optional">Optional</span></label>
+              <input id="f-quantity" name="quantity" type="text" placeholder="e.g. 500 g cathode powder, 10 sets of coin-cell parts">
+            </div>
+            <div class="field">
+              <label for="f-timeline">Required timeline <span class="field__optional">Optional</span></label>
+              <input id="f-timeline" name="timeline" type="text" placeholder="e.g. within 2 weeks / end of December">
+            </div>
+
             <div class="field field--full">
               <label for="f-message">Your inquiry<span class="req">*</span></label>
               <textarea id="f-message" name="message" required placeholder="e.g. Quotation and lead time for 500 g of LMFP cathode powder and 10 sets of CR2032 coin-cell parts."></textarea>
@@ -241,6 +280,48 @@
       </div>
     </div>
   </section>
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section__title">Multi-vendor custom sourcing — frequently asked questions</h2>
+      <p class="section__lead">From small R&D lots to institutional purchase paperwork — the eight questions that come up most in real quotations.</p>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>How does your sourcing and supply work?</summary>
+          <div class="faq__body"><p>GreenBio Materials Science operates as a <strong>multi-vendor custom sourcing</strong> partner. We review the item, specification, quantity and lead time you ask for, compare domestic and overseas suppliers, and advise what can be supplied and on what terms.</p><p>That is why no stock levels or fixed prices are listed here — each inquiry is compared against several suppliers that fit your conditions, and we propose an equivalent or better alternative when a product is discontinued or in short supply.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Can I buy small R&amp;D quantities? What is the minimum order?</summary>
+          <div class="faq__body"><p>It depends on the item. Materials are often quoted by the manufacturer pack size (e.g. 7.5 kg/bag), but small R&D lots of 1–5 kg can be split depending on the supplier and stock. For items made to formulation, such as electrolytes, we can quote from 1 kg and produce to order.</p><p>In some cases <strong>small-quantity supply is restricted by the supplier's policy, stock availability, or original packaging units.</strong> Where that applies we advise the minimum order quantity (MOQ) first; if you need only a small amount, we look for an equivalent or better specification, or another supplier who can split the pack, and propose that instead.</p><p>Tell us the quantity and purpose (coin-cell testing, pouch cell, pilot run) and we will advise the smallest supply unit available and the price at that unit.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What should I include in a quotation request?</summary>
+          <div class="faq__body"><p>Six things give you an accurate quote in one round.</p><ul><li>Item name (grade or model name if known)</li><li>Specification (particle size, purity, thickness, width)</li><li>Quantity (pack unit or individual pieces)</li><li>Required lead time</li><li>Purpose (research, evaluation, production; institutional purchase or not)</li><li>Invoice name and documents required</li></ul><p>If the specification is not settled yet, the use and throughput alone are enough for us to compare candidate specifications.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What lead times do you usually see?</summary>
+          <div class="faq__body"><ul><li>Domestic stock: 2–3 days to 1 week after order</li><li>Domestic production or procurement: about 2–3 weeks</li><li>Specialty materials such as SiC: 4–5 weeks, depending on quantity</li><li>Imported items (PVDF etc.): 4–8 weeks including export review and customs</li><li>Equipment: 4–8 weeks depending on model; imported units include customs</li></ul><p>The confirmed lead time is advised after the order is placed and the supplier is checked, and we tell you immediately if it changes.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Can I get COA, MSDS or a test report?</summary>
+          <div class="faq__body"><p>Yes. We provide COA (certificate of analysis) and MSDS for the items we supply. Because the documents come from the original manufacturer, a request can take 1–3 business days; for discontinued or changed models the latest grade documentation is supplied instead.</p><p>If a shipment certificate is needed for an institutional delivery, please tell us when ordering.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Do you support institutional comparison quotations, tax invoices and inspection documents?</summary>
+          <div class="faq__body"><p>Yes. We prepare two copies of a comparison quotation for institutional or corporate approval, issue tax invoices and transaction statements under a name different from the quotation when required, and provide product photos, inspection reports and signed contracts.</p><p>Remarks in the invoice note field and a specified issue date are also possible.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>The product I use has been discontinued — is there an alternative?</summary>
+          <div class="faq__body"><p>Yes. When an item is discontinued or in short supply we look for an equivalent or higher grade and advise the differences from your current specification (particle size, content, viscosity and so on).</p><p>We also check suppliers that still hold stock, so you can decide after evaluation.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>How long is a quotation valid, and can prices change?</summary>
+          <div class="faq__body"><p>A quotation is valid for 30 days from the issue date by default; for institutional submission we can issue up to three months (comparison quotations included).</p><p>Prices can move with raw materials, exchange rates and supplier policy, so we re-confirm at the time of order and state this on the quotation. If you need a fixed price, please order within the validity period.</p></div>
+        </details>
+      </div>
+      <p class="faq__more">For anything else, write to <a href="mailto:greenbioms@gmail.com">greenbioms@gmail.com</a>, or send it through the inquiry form above with the item and specification.</p>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -268,6 +349,8 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/app.js?v=20261213-2" defer></script>
+<script src="/assets/js/app.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/catalog.js?v=20261215-draft1" defer></script>
+<script src="/assets/js/sourcing.js?v=20261215-draft1" defer></script>
 </body>
 </html>
