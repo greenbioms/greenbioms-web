@@ -69,7 +69,7 @@
 
 `privacy/index.html`(국문) · `en/privacy/index.html`(영문) 이 `/privacy/` · `/en/privacy/` 로 게시됩니다.
 수집 항목·이용 목적·보유 기간·처리 위탁(Web3Forms · Cloudflare · GitHub)·정보주체의 권리·개인정보 보호책임자
-(대표 조명숙, `greenbioms@gmail.com`)를 담고 있으며, 시행일은 2026-12-15(버전 1.0)입니다.
+(대표 조명숙, `greenbioms@gmail.com`)를 담고 있으며, 시행일은 2026-12-18(버전 1.1)입니다.
 내용을 고칠 때는 두 파일의 같은 항목을 함께 고치고, 시행일과 버전, `sitemap.xml`의 `lastmod`도 갱신합니다.
 모든 페이지 푸터의 `개인정보처리방침`(영문 `Privacy Policy`) 링크가 이 페이지를 가리킵니다.
 
