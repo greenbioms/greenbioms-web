@@ -2,3 +2,10 @@
 /inquiry-services-page.html /inquiry-services-page/ 301
 /handled-items.html /handled-items/ 301
 /lab-equipment.html /lab-equipment/ 301
+
+# Wix 시절 기본 템플릿 주소(2026-12-21~22 Google 404) → 관련 페이지로 301
+/product-page/%EC%A0%9C%ED%92%88%EB%AA%85-2 /handled-items/ 301
+/product-page/%EC%A0%9C%ED%92%88%EB%AA%85-3 /handled-items/ 301
+/category/all-products /handled-items/ 301
+/portfolio / 301
+/portfolio-collections/my-portfolio/project-title-3 / 301
